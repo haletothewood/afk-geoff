@@ -4,6 +4,10 @@
 
 # AFK Geoff
 
+## Project status: retired
+
+AFK Geoff was retired on 9 December 2026. Active development has ended. The code and documentation are retained for reference; the roadmap and usage instructions below describe the project before retirement.
+
 **Give your coding agent a brief. Get verified changes and a reviewable pull request.**
 
 AFK runs Codex, Claude, or a custom CLI in an isolated Git worktree. It runs your checks, asks a reviewer to inspect the result, and sends issues through a bounded fix loop. You get the branch, logs, verification results, and a structured handoff to decide what happens next.
